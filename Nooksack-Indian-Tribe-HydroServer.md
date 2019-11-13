@@ -1,14 +1,14 @@
-#Overview 
+# Overview 
 
-**News (Public Audience)**
+** News (Public Audience)**
 The Nooksack Indian Tribe is archiving and making air temperature data available to the public at 
 http://data.cuahsi.org/.  This work was made possible by a project ...UW...link.... see our Citation Instructions for hyperlinks to code, data, and our Data in Brief Elsevier journal article.
 
-**Report (Academic Audience)**
+** Report (Academic Audience)**
 
 [What we did, formatting template, standard upload]
 
-**How to view and access the data**
+** How to view and access the data**
 
 [screen shots of where and what the data is]
 

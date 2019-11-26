@@ -1,0 +1,4 @@
+-ODM2 template and purpose
+-use code to automate template then communicate with existing tribal SQL servers
+-easier for tribes to get data on viewing server
+--how get data on SHIAPP maps

@@ -1,8 +1,7 @@
 Welcome to the CurvyLapseRate wiki!
 
-Welcome to the CurvyLapseRate wiki!  
 
-## This the home of draft web content and scientific work in progress. 
+## This is the home of draft web content and scientific work in progress. 
 
 To learn about how we collect air temperature data on Mt. Baker and join the network: 
 
